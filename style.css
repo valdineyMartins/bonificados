@@ -171,14 +171,16 @@ nav ul li a:hover {
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
+    justify-content: center;
     align-items: center;
     gap: 10px;
     padding: 12px;
     overflow-x: auto;
+    text-align: center;
 }
 
 .dicas button {
-    flex: 1 0 auto;
+    flex: 0 0 auto;
     min-width: max-content;
     background-color: transparent;
     color: #ffffff;
@@ -206,7 +208,9 @@ nav ul li a:hover {
         padding: 8px 10px;
     }
 }
-
+h3{
+    text-align: center;
+}
 /* ===== SMARTPHONES PEQUENOS ===== */
 @media (max-width: 480px) {
     #conteudo-site {
